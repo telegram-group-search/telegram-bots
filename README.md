@@ -19,7 +19,7 @@ Telegram（电报、纸飞机）自带的搜索对中文关键词支持有限，
 | 神马搜索 | [@smss](https://t.me/smss) | [@SM1234Bot](https://t.me/SM1234Bot) | 别家搜不到时找相似内容 | 270 万 |
 | Super | [@Super](https://t.me/Super) | [@SearcNBot](https://t.me/SearcNBot) | 老群老资源、小程序 | 72 万 |
 | Searchee Bot | [@SearcheeBot](https://t.me/SearcheeBot) | — | 英文频道 | 24 万 |
-| Argox | [@argox](https://t.me/argox) | — | 俄语、英语频道和群组 | — |
+| Argox | [@argo](https://t.me/argo) | — | 俄语、英语频道和群组 | 72 万 |
  
 月用户数取自「直接打开」一栏对应的 Telegram 公开资料页，2026 年 12 月核对，四舍五入到万，不含备用号。
  
