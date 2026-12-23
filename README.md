@@ -12,7 +12,7 @@ Telegram（电报、纸飞机）自带的搜索对中文关键词支持有限，
 
 | 机器人 | 直接打开 | 备用入口 | 适合找 | 月用户数（约） |
 | --- | --- | --- | --- | ---: |
-| 快搜 | [@kuai](https://t.me/kuai) | [@kuaia](https://t.me/kuaia) | 活跃群组、群聊记录 | 606 万 |
+| 快搜 | [@kuai](https://t.me/kuai) | [@kuaia](https://t.me/kuaia) | 活跃群组、群聊记录 | 640 万 |
 | 搜搜 SOSO | [@soso](https://t.me/soso) | [@sosobestbot](https://t.me/sosobestbot) | 精品频道、经典资源合集 | 240 万 |
 | 神马搜索 | [@smss](https://t.me/smss) | [@SM1234Bot](https://t.me/SM1234Bot) | 别家搜不到时找相似内容 | 270 万 |
 | Super | [@Super](https://t.me/Super) | [@SearcNBot](https://t.me/SearcNBot) | 老群老资源、小程序 | 71 万 |
