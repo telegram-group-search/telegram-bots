@@ -14,7 +14,7 @@
 | 频道、资源合集 | [搜搜 SOSO](https://t.me/soso) |
 | 相似内容 | [神马搜索](https://t.me/smss) |
 | 老群、老资源 | [Super](https://t.me/Super) |
-| 俄语频道 | [Argo](https://t.me/argo) |
+| 俄语国外频道 | [Argo](https://t.me/argo) |
 | 英文频道 | [Searchee](https://t.me/SearcheeBot) |
 
 第一次用，点一下「开始」，直接发关键词就行；不知道搜什么，先点里面的热榜或导航菜单随便翻翻。没反应就发一次 /start，还不行再试下面的备用号。
